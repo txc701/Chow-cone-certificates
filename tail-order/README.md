@@ -63,3 +63,6 @@ These are tests, not proofs. Run from inside `checks/`.
   checks, no failure.
 * `semismall_check.py`: the semi-small recursions, the line lemma and the deletion increments on
   30 matroids (1,218 checks, no failure); uses `indep.py`.
+* `run2.py SEED COUNT`: the tail order on matroids outside the four classes. `run2.py 1 1500`
+  (log included) tests 1,413 matroids of ranks 3 to 6 on at most 10 points, both polynomials
+  (2,826 tests); 1,073 of them are not paving; no failure. Uses `indep.py`.
