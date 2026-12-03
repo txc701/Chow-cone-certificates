@@ -3,3 +3,4 @@ __pycache__/
 .pytest_cache/
 build-pdf/
 results/functional_scan/witnesses.jsonl.gz
+tail-order/lean/build/

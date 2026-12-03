@@ -1,0 +1,214 @@
+  12 Boolean polynomials: the uniform formula at n = r gives A_r and tA_r                                                     11 checks, failures 0
+  12 bridge: narrower and symmetric => E phi smaller for convex phi (paving)                                                 220 checks, failures 0
+  12 bridge: narrower and symmetric => E phi smaller for convex phi (rank-three cores)                                      1584 checks, failures 0
+  12 bridge: narrower and symmetric => E phi smaller for convex phi (sums of lines)                                         3828 checks, failures 0
+  12 bridge: narrower and symmetric => E phi smaller for convex phi (uniform)                                                528 checks, failures 0
+  12 bridge: nondecreasing functions of |X - D/2| (paving)                                                                    80 checks, failures 0
+  12 bridge: nondecreasing functions of |X - D/2| (rank-three cores)                                                         576 checks, failures 0
+  12 bridge: nondecreasing functions of |X - D/2| (sums of lines)                                                           1392 checks, failures 0
+  12 bridge: nondecreasing functions of |X - D/2| (uniform)                                                                  192 checks, failures 0
+  12 listed values of A_n and tA_n                                                                                             1 checks, failures 0
+  12 mixture lemma on the chain q_0, ..., q_{r-1} with random weights                                                        132 checks, failures 0
+  12 mixture lemma: the identity in the proof                                                                               3000 checks, failures 0
+  12 remark (deletion): M is not narrower than M minus e, both satisfy the tail order, and e is not a coloop                   1 checks, failures 0
+  12 remark (deletion): tail fractions 170/449 > 132/349, both below 9/20                                                      1 checks, failures 0
+  12 remark (deletion): the two Chow polynomials                                                                               1 checks, failures 0
+  12 remark (tails and certificates): E|F_c - 2| = 1/2 and E|X_4 - 2| = 7/15                                                   1 checks, failures 0
+  12 remark (tails and certificates): Pr(|F_c - 2| >= 1) = 1/2 and Boolean value 54/120 = 9/20                                 1 checks, failures 0
+  12 remark (tails and certificates): flag polynomial of (3,3) is x + 2x^2 + x^3                                               1 checks, failures 0
+  12 rule: p narrower than q1, q2 => p narrower than q1 + q2                                                                1865 checks, failures 0
+  12 rule: p1, p2 narrower than q => p1 + p2 narrower than q                                                                1868 checks, failures 0
+  12 rule: shift by x (ambient degree D+2)                                                                                  4000 checks, failures 0
+  12 rule: transitivity through a nonzero middle term                                                                       1302 checks, failures 0
+  12 tA_n = sum_j C(n,j) x^{n-j} A_j equals 1 + x sum_{s>=1} C(n,s) A_s                                                       20 checks, failures 0
+  12 the zero polynomial is narrower than, and wider than, everything                                                       4000 checks, failures 0
+  12 x is narrower than (1+x)^2 in P_2                                                                                         1 checks, failures 0
+  13 (d2_m) is a recurrence family of type (0, gamma_m = 2(m+1))                                                               1 checks, failures 0
+  13 (d_m) is a recurrence family of type (0, gamma_m = m+1)                                                                   1 checks, failures 0
+  13 (x A_{m+1}) is a recurrence family of type (2, gamma = 0)                                                                 1 checks, failures 0
+  13 A_n = sum_k C(n,k) d_k                                                                                                   20 checks, failures 0
+  13 A_n(1) = n! and A_n symmetric unimodal in P_{n-1}                                                                        20 checks, failures 0
+  13 Phi preserves symmetric unimodality                                                                                    1500 checks, failures 0
+  13 Phi preserves symmetry                                                                                                 1500 checks, failures 0
+  13 Phi: Leibniz rule                                                                                                      1500 checks, failures 0
+  13 Phi: Phi_D p = D x p + x(1-x) p'                                                                                       1500 checks, failures 0
+  13 Phi: Phi_{D+2}(x p) = (x + x^2) p + x Phi_D(p)                                                                         1500 checks, failures 0
+  13 Phi: mass (Phi_D p)(1) = D p(1), and Phi_D p in P_{D+1}                                                                1500 checks, failures 0
+  13 Phi_m((1+x)^m) = 2 m x (1+x)^{m-1}                                                                                       17 checks, failures 0
+  13 blocks: (1+x)[m-1] = [m] + x[m-2]                                                                                        15 checks, failures 0
+  13 blocks: (1+x)[m-1] narrower than [m]                                                                                     15 checks, failures 0
+  13 blocks: x[m-2] narrower than [m]                                                                                         15 checks, failures 0
+  13 chain property: (1+x)^{N-j} c_j narrower than (1+x)^{N-i} c_i for i <= j                                                129 checks, failures 0
+  13 closure (exhaustive, coefficients <= 3)                                                                                  39 checks, failures 0
+  13 closure: (1+x) p in R_{D+1}                                                                                            1212 checks, failures 0
+  13 closure: Phi_D p in R_{D+1}                                                                                            1212 checks, failures 0
+  13 closure: the generated polynomial lies in R_D                                                                          1212 checks, failures 0
+  13 closure: x p in R_{D+2}                                                                                                1212 checks, failures 0
+  13 convolution lemma (exhaustive, small coefficients)                                                                    12798 checks, failures 0
+  13 convolution proof: cen_k(pu) = sum_i p_i h(2i - D)                                                                     1500 checks, failures 0
+  13 convolution proof: cen_k(pu) = sum_{l = D mod 2} delta_l cen_{l+1}(p)                                                  1500 checks, failures 0
+  13 convolution proof: delta_l >= 0 for l >= 0, and h is even                                                              1500 checks, failures 0
+  13 convolution proof: h(z) - h(z+2) is the sum of the two brackets                                                        1500 checks, failures 0
+  13 excedances and descents are equidistributed (n <= 7)                                                                      8 checks, failures 0
+  13 family members are symmetric unimodal in P_{m+eps}                                                                      129 checks, failures 0
+  13 family: c_m in R_{m+eps}                                                                                                 77 checks, failures 0
+  13 family: c_{m+1} narrower than (1+x) c_m                                                                                  77 checks, failures 0
+  13 family: x c_m narrower than (1+x) c_{m+1}                                                                                77 checks, failures 0
+  13 forward: Phi_D p narrower than (1+x) p for symmetric p                                                                 1500 checks, failures 0
+  13 forward: telescoping identity                                                                                          1500 checks, failures 0
+  13 forward: theta(N) = 0 and theta(j) >= 0 for 2j+1 >= N                                                                  1500 checks, failures 0
+  13 listed values of d2_m                                                                                                     1 checks, failures 0
+  13 listed values of d_n                                                                                                      1 checks, failures 0
+  13 recurrence of A_n against permutations by excedances (n <= 7)                                                             8 checks, failures 0
+  13 recurrence of d_n against derangements by excedances (n <= 7)                                                             8 checks, failures 0
+  13 reverse comparison (exhaustive, coefficients <= 3)                                                                       39 checks, failures 0
+  13 reverse: telescoping identity                                                                                          1212 checks, failures 0
+  13 reverse: theta(N) = 0 and theta(j) >= 0 for 2j+1 >= N                                                                  1212 checks, failures 0
+  13 reverse: x p narrower than (1+x) Phi_D p for p in R_D                                                                  1212 checks, failures 0
+  13 telescoping criterion: for symmetric p, q in P_D, p is narrower than q iff theta >= 0 on 2j+1 >= D                     4000 checks, failures 0
+  14 augmented formula in the form 1 + x sum_s C(n,s) A_s [r-s]                                                               44 checks, failures 0
+  14 chain: q_j narrower than q_i for i <= j                                                                                  22 checks, failures 0
+  14 formula for uniform matroids against lattices of flats (augmented)                                                       28 checks, failures 0
+  14 formula for uniform matroids against lattices of flats (ordinary)                                                        28 checks, failures 0
+  14 q_1 = 0 in the ordinary case; all other q_s are nonzero                                                                  22 checks, failures 0
+  14 terms q_s lie in P_D and are symmetric                                                                                   22 checks, failures 0
+  14 theorem: U_{r,n+1} narrower than U_{r,n}                                                                                308 checks, failures 0
+  14 theorem: tail order for U_{r,n}                                                                                         308 checks, failures 0
+  15 K_h = sum_s C(h,s) g_s and K_{r-1} = q_{r-1}                                                                             20 checks, failures 0
+  15 K_{r-1} = sum_s C(r-1,s) g_s = q_{r-1}                                                                                   18 checks, failures 0
+  15 Step 1 (pivot): Omega_j <= 0 for j < s_*                                                                                117 checks, failures 0
+  15 Step 1 (pivot): vartheta in [0,1]                                                                                       117 checks, failures 0
+  15 Step 1: if omega_i > 0 then omega_j >= 0 for j >= i                                                                     117 checks, failures 0
+  15 Step 1: the sum of the omega_s equals gap(q_{r-1}) >= 0                                                                 117 checks, failures 0
+  15 Step 2: Lambda(n) = sum_s C(n,s) gap(P_s)                                                                               117 checks, failures 0
+  15 Step 3: Lambda(r) = 0                                                                                                   117 checks, failures 0
+  15 Step 4: P_j narrower than P_i for i <= j                                                                                117 checks, failures 0
+  15 Step 5: Lambda(n) >= 0 for r <= n <= r + 20                                                                             117 checks, failures 0
+  15 Step 5: the numbers C(r,s) Lambda_s change sign at most once (from - to +) and sum to 0                                 117 checks, failures 0
+  15 decomposition of the Chow polynomials of a paving matroid                                                                20 checks, failures 0
+  15 decomposition: chain weights of a Boolean lattice, wt_s = d_s (ordinary) and wt_s = x A_s (augmented)                    18 checks, failures 0
+  15 derangement numbers d_s(1) for s = 2, ..., 5 are 1, 2, 9, 44                                                              1 checks, failures 0
+  15 derangement numbers: d_s(1) = s d_{s-1}(1) + (-1)^s                                                                      18 checks, failures 0
+  15 g_j narrower than g_i for i <= j                                                                                         18 checks, failures 0
+  15 g_j narrower than q_i for i <= j+1                                                                                       18 checks, failures 0
+  15 hyperplanes: I_s >= (s+1) C(n,s+1) for s <= r-3                                                                          10 checks, failures 0
+  15 hyperplanes: at least n hyperplanes                                                                                      10 checks, failures 0
+  15 hyperplanes: kappa_s = I_s / C(r-1,s) nondecreasing                                                                      10 checks, failures 0
+  15 mixed terms nu_s are nonzero                                                                                             18 checks, failures 0
+  15 mixed terms, exceptional case r = 6: nu_3 = x + 5x^2 + 5x^3 + x^4 and nu_4 = x + 12x^2 + 12x^3 + x^4                      1 checks, failures 0
+  15 mixed terms, exceptional case r = 6: tail fractions 1, 1 (k = 1); 2/26 <= 2/12 (k = 2, 3); 0, 0 (k >= 4)                  1 checks, failures 0
+  15 mixed terms, main case: 1 - v = m/(m + beta(m-1)), 1 - v' = (m-1)/(m-1+beta'(m-2)), alpha = m/(2m-2)                     49 checks, failures 0
+  15 mixed terms, main case: alpha(1 - v') <= 1 - v is equivalent to beta(m-1) <= (1+2beta')(m-2)                             49 checks, failures 0
+  15 mixed terms, main case: augmented beta = beta' = 1                                                                       28 checks, failures 0
+  15 mixed terms, main case: beta = 1 - (-1)^s/d_s(1), beta' = 1 + (-1)^s/d_{s+1}(1)                                          21 checks, failures 0
+  15 mixed terms, main case: masses q_s(1) = c_s(1) m, g_{s-1}(1) = c_{s-1}(1)(m-1), g_s(1) = c_s(1)(m-2)                     49 checks, failures 0
+  15 mixed terms, main case: ordinary s = 3: beta = 3/2, beta' = 8/9, condition 27(m-1) <= 50(m-2)                             6 checks, failures 0
+  15 mixed terms, main case: ordinary s >= 4: beta <= 10/9, beta' >= 43/44, 2 beta <= 1 + 2 beta'                             15 checks, failures 0
+  15 mixed terms, main case: the condition holds except for ordinary s = 3, m = 3                                             49 checks, failures 0
+  15 mixed terms, main case: zeta <= xi, fr(nu_s) >= (1-v) xi + v zeta, fr(nu_{s+1}) <= (1-v')(alpha xi + (1-alpha) zeta) + v' zeta     427 checks, failures 0
+  15 mixed terms, special case: augmented nu_1 = 2x[r-1]                                                                       9 checks, failures 0
+  15 mixed terms, special case: augmented nu_2 = x(1+x)[r-2] + 2x^2[r-3], narrower than nu_1                                   8 checks, failures 0
+  15 mixed terms, special case: ordinary nu_2 = q_2 = x[r-2] = nu_1 (g_1 = 0)                                                  9 checks, failures 0
+  15 mixed terms, special case: ordinary nu_3 = q_3 + 3 g_2 narrower than nu_2 = q_2                                           7 checks, failures 0
+  15 mixed terms: nu_j narrower than nu_i for 1 <= i <= j (and than q_0)                                                      18 checks, failures 0
+  15 mixed terms: q_{s+1} narrower than q_s + g_s                                                                             18 checks, failures 0
+  15 rank 2: polynomials 1 + x and 1 + (1+m) x + x^2, and the tail order                                                       7 checks, failures 0
+  15 remark: for r = 5, k = 1 (ordinary) g_0 = x + x^2 + x^3 has tail fraction 2/3 > 9/20, so omega_0 < 0                      1 checks, failures 0
+  15 theorem: tail order for the paving example                                                                               20 checks, failures 0
+  16 line lemma, Step 1: CH_{N_m} - CH_{N_{m-1}} = x Sigma' (and augmented), for m = 3, 4, 5                                  69 checks, failures 0
+  16 line lemma, Step 2: CH_{N_2} = (1+x) CH_{M_1} + x (Sigma' + Sigma'')                                                     23 checks, failures 0
+  16 line lemma, Step 2: aCH_{N_2} = (1+x) aCH_{M_1} + x (Sigma'_aug + Sigma''_aug)                                           23 checks, failures 0
+  16 line lemma, Step 3: Sigma' = Sigma''                                                                                     23 checks, failures 0
+  16 line lemma, Step 3: Sigma'_aug = Sigma''_aug + aCH_M                                                                     23 checks, failures 0
+  16 line lemma, Step 4: 2x Sigma' = CH_{N_2} - (1+x) CH_{M_1}, and the augmented analogue with + x aCH_M                     23 checks, failures 0
+  16 line lemma, augmented                                                                                                    69 checks, failures 0
+  16 line lemma, ordinary                                                                                                     69 checks, failures 0
+  16 proposition (a), (b): deletion of an element (coloop or not), augmented                                                 143 checks, failures 0
+  16 proposition (a), (b): deletion of an element (coloop or not), ordinary (E != {i})                                       142 checks, failures 0
+  16 proposition (b): CH_{M+U(1,1)} = (1+x) CH_M + x Gamma(M) for nonempty M (off by x for the empty matroid)                 23 checks, failures 0
+  16 proposition (b): aCH_{M+U(1,1)} = (1+x) aCH_M + x Gamma^aug(M)                                                           23 checks, failures 0
+  17 Bt rules (a): Bt_{n+1}(c) = (1+x) Bt_n(c) + Bt_n(sh c)                                                                  118 checks, failures 0
+  17 Bt rules (b): Bt_n(lift c) = Bt_{n+2}(c) - (1+x) Bt_{n+1}(c) + x Bt_n(c)                                                118 checks, failures 0
+  17 Bt rules (c): Phi_n(Bt_n(c)) = Bt_n(Phi c) + 2 n x Bt_{n-1}(c)   (c = d)                                                 14 checks, failures 0
+  17 Bt rules (c): Phi_n(Bt_n(c)) = Bt_n(Phi c) + 2 n x Bt_{n-1}(c)   (c = d2)                                                14 checks, failures 0
+  17 after the lift lemma: (lift d2)_0 = 3x and (lift d2)_1 = 4x + 4x^2, while Phi_2(3x) = 3x + 3x^2                           1 checks, failures 0
+  17 closed forms, proof: Bt_n(sh d2) = Phi_n(Bt_n(d2))                                                                       14 checks, failures 0
+  17 closed forms, proof: V_{n+1} = (1+x) V_n + Phi_n(V_n) for V_n = A_{n+1}                                                  15 checks, failures 0
+  17 closed forms: A_{n+1} = Bt_n(d2)                                                                                         15 checks, failures 0
+  17 closed forms: L^aug_{r,k} = 2^{-k} Bt_{r-2k}(lift^k d)                                                                   56 checks, failures 0
+  17 closed forms: L^aug_{r,k} in P_r, symmetric, nonzero                                                                     56 checks, failures 0
+  17 closed forms: L_{r,k} = 2^{-k} Bt_{r-1-k}(sh^k d2)                                                                       91 checks, failures 0
+  17 closed forms: L_{r,k} in P_{r-1}, symmetric; zero only for (r,k) = (2,1)                                                 91 checks, failures 0
+  17 closed forms: tA_n = Bt_n(d)                                                                                             15 checks, failures 0
+  17 comparisons (i): Bt_{n+1}(c) narrower than (1+x) Bt_n(c)                                                                118 checks, failures 0
+  17 comparisons (ii): Bt_n(sh c) narrower than Bt_{n+1}(c)                                                                  118 checks, failures 0
+  17 comparisons (iii): (4 C(n+1,l-1) + C(n,l)) / C(n+2,l) = (l^2 + (2n+1) l + (n+1)(n+2)) / ((n+1)(n+2))                    118 checks, failures 0
+  17 comparisons (iii): Bt_n(lift c) narrower than Bt_{n+2}(c)                                                               118 checks, failures 0
+  17 comparisons (iii): the regrouping in the proof, O'_j narrower than O_j, and O_j(1) = 4 O'_j(1)                          118 checks, failures 0
+  17 corollary (a): L_{r,j} narrower than L_{r,i} for i <= j                                                                  13 checks, failures 0
+  17 corollary (b): L^aug_{r,j} narrower than L^aug_{r,i} for i <= j                                                          13 checks, failures 0
+  17 expansion of the Chow polynomial of a sum of lines against lattices of flats                                             17 checks, failures 0
+  17 expansion of the augmented Chow polynomial of a sum of lines against lattices of flats                                   17 checks, failures 0
+  17 lemma on elementary symmetric polynomials: e_i e_l <= e_j e_j' for i <= j <= l, i + l = j + j'                         3000 checks, failures 0
+  17 lift lemma: (lift d)_0 = 2x and (lift d)_1 = 2x + 2x^2                                                                    1 checks, failures 0
+  17 lift lemma: lift^k d is a recurrence family of type (2k, gamma_m = m+1)                                                   3 checks, failures 0
+  17 lift lemma: random recurrence families with gamma_m = m+1                                                                62 checks, failures 0
+  17 listed values of the line coefficients                                                                                    1 checks, failures 0
+  17 theorem (a): tail order for sums of lines                                                                               440 checks, failures 0
+  17 theorem (b): raising one y_i makes the polynomial narrower                                                             1120 checks, failures 0
+  17 theorem (c): a balancing transfer makes the polynomial narrower                                                         384 checks, failures 0
+  17 theorem (d): balanced is narrowest, all excess on one line is widest                                                    440 checks, failures 0
+  18 (L^aug)' = L^aug (3u + 1 + x)/2                                                                                           1 checks, failures 0
+  18 6 Theta_r(1) = r!, 2 L_{r,1}(1) = (r-2)(r-1)!, 2 L_{r,1} = Phi_{r-2}(A_{r-1})                                            11 checks, failures 0
+  18 A' = (1-x) A + x A^2                                                                                                      1 checks, failures 0
+  18 A'' = u A'                                                                                                                1 checks, failures 0
+  18 A''' = 6 x (A')^2 + (1-x)^2 A'                                                                                            1 checks, failures 0
+  18 Eulerian numbers: A_{n+1,j} = (j+1) A_{n,j} + (n+1-j) A_{n,j-1}                                                          17 checks, failures 0
+  18 L^aug_{r,1} narrower than (1+x) L^aug_{r-1,1} and than tA_r                                                              11 checks, failures 0
+  18 L_{r,1} narrower than Theta_r                                                                                            11 checks, failures 0
+  18 L_{r,1} vs Theta_r: case 2j = r-1: theta(j)/(r-1)! = 3j eta_j - (j-1) eta_{j-1}                                           6 checks, failures 0
+  18 L_{r,1} vs Theta_r: case 2j = r-2: theta(j) = 0                                                                           5 checks, failures 0
+  18 L_{r,1} vs Theta_r: eta_{j-1} = 2j zeta_{j-1} and eta_j >= (j-1) zeta_{j-1}                                               5 checks, failures 0
+  18 L_{r,1} vs Theta_r: telescoping identity with theta(j) = (r-1)! [(2j+2-r) alpha_j - (r-2)(eta_{j-1} - eta_j)]            11 checks, failures 0
+  18 L_{r,1} vs Theta_r: theta(j) >= 0 for 2j >= r-2                                                                          11 checks, failures 0
+  18 L_{r,1} vs Theta_r: theta(j)/(r-1)! = [(2j+2-r)(j+1) + r-2] eta_j + (r-2-j)(2j-r) eta_{j-1}                              11 checks, failures 0
+  18 L_{r,2} narrower than Theta_r                                                                                            11 checks, failures 0
+  18 Theta_3 = x and Theta_4 = 2x + 2x^2                                                                                       1 checks, failures 0
+  18 Theta_r has nonnegative coefficients, is symmetric in P_{r-1} and nonzero                                                11 checks, failures 0
+  18 Theta_r narrower than A_r                                                                                                11 checks, failures 0
+  18 Theta_r narrower than A_r: telescoping identity, theta(N) = 0, theta(j) >= 0 for 2j+1 >= N                               11 checks, failures 0
+  18 augmented increment = ((ell+ell_2)/3) L^aug_{r,1} - ((2ell-3-ell_2)/3)(1+x) L^aug_{r-1,1}                               369 checks, failures 0
+  18 augmented increment narrower than L^aug_{r,1} and than tA_r                                                             369 checks, failures 0
+  18 central-difference lemma: p = q - (1-x)^2 u >= 0, q symmetric, u symmetric unimodal => p narrower than q               2321 checks, failures 0
+  18 contraction by e: Chow polynomial A_{r-1} + (ell-2) L_{r-1,1}                                                           369 checks, failures 0
+  18 convolution (i)                                                                                                          11 checks, failures 0
+  18 convolution (ii)                                                                                                         11 checks, failures 0
+  18 convolution (iii)                                                                                                        11 checks, failures 0
+  18 convolution (iv)                                                                                                         11 checks, failures 0
+  18 convolution (v)                                                                                                          11 checks, failures 0
+  18 convolution (vi)                                                                                                         11 checks, failures 0
+  18 example: U(3,4): increments 3x and 4x + 4x^2; CH = 1 + 7x + x^2, aCH = 1 + 11x + 11x^2 + x^3                              1 checks, failures 0
+  18 facts: ell >= 2, ell_2 <= ell, ell_2 <= 2 ell - 3                                                                       123 checks, failures 0
+  18 increments have nonnegative coefficients                                                                                369 checks, failures 0
+  18 ordinary increment = L_{r,1} + (ell-2) L_{r,2} + (ell_2 - ell/2) Theta_r                                                369 checks, failures 0
+  18 ordinary increment narrower than Theta_r and than A_r                                                                   369 checks, failures 0
+  18 quadratic recurrence A_{n+1} = (1+x)A_n + x sum_{0<k<n} C(n,k) A_k A_{n-k}                                               18 checks, failures 0
+  18 series identities: x tA' A' = L^aug (u+1+x)/2, x tA A'' = L^aug u, x tA L = L^aug (u-1-x)/2                               1 checks, failures 0
+  18 series of 2 L_{j+3,2} - Theta_{j+3} is L' - (1+x) L - x (A')^2 = 2 x (A - 1) L                                            1 checks, failures 0
+  18 series of L_{j+2,1}: twice it equals A'' - (1+x) A' = (u - 1 - x) A', and it equals x (A - 1) A'                          1 checks, failures 0
+  18 series of Theta_{j+3} is (A''' - (1-x)^2 A')/6 = x (A')^2                                                                 1 checks, failures 0
+  18 tA' = tA (1 + x A)                                                                                                        1 checks, failures 0
+  18 tA'' - (1+x) tA' + x tA = 2 x tA A'                                                                                       1 checks, failures 0
+  18 theorem: tail order for a simple rank-three matroid plus coloops                                                         72 checks, failures 0
+  18 u^2 = (1-x)^2 + 4 x A'                                                                                                    1 checks, failures 0
+  18 x sum_k C(r-3,k) tA_k A_{r-2-k} = L^aug_{r-1,1}                                                                          11 checks, failures 0
+  18 x tA A' is the generating function of L^aug_{j+2,1}                                                                       1 checks, failures 0
+  control: (1+x)^2 is not narrower than x in P_2                                                                               1 checks, failures 0
+  control: convolution (i) with 5 in place of 6 fails                                                                          1 checks, failures 0
+  control: convolution with a non-unimodal symmetric factor can fail                                                           1 checks, failures 0
+  control: d_m is not a recurrence family of type (0, m+2)                                                                     1 checks, failures 0
+  control: line lemma with (m-1) in place of (m-2) fails                                                                       1 checks, failures 0
+  control: the flag type (3,3) is not narrower than the Boolean polynomial in rank 5                                           1 checks, failures 0
+  control: the lift of d2 is not a recurrence family of type (2, gamma_m = 2(m+1))                                             1 checks, failures 0
+  control: the reverse comparison fails without the ratio condition                                                            1 checks, failures 0
+RMAX = 11, SEED = 2: 213 statements, 85254 checks, 0 failures

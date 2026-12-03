@@ -33,6 +33,13 @@ Every statement about matroids rests on two results of Cheng and Lin that are **
 re-proved here: their flag expansion of the Chow polynomial (Proposition 3.26) and their
 monotonicity lemma (Lemma 3.29).
 
+## After `v1.2`: the central tail order
+
+`tail-order/` holds a Lean library and exact checks for a further result, the central tail order
+against the Boolean matroid for uniform matroids, paving matroids, sums of lines and rank-three
+matroids with coloops. It is not part of a tagged release and is not yet in the manuscript; see
+`tail-order/README.md` for what is and is not machine-checked.
+
 ## The Lean theorems
 
 `lean/ChowCone/Main.lean` (Lean `v4.32.2`, Mathlib `v4.32.2`) ends with
