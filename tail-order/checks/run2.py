@@ -2,8 +2,9 @@
 Python 3, standard library only; run from inside this directory (uses indep.py).
     usage: python3 run2.py SEED COUNT        (the quoted count is: run2.py 1 1500)
 
-Tests thirteen named matroids and COUNT random draws of matroids representable over GF(2), GF(3),
-GF(5), of ranks 3 to 6 on at most 10 points (draws of smaller rank are skipped).  For each matroid
+Tests thirteen named matroids (two of them on 11 points) and COUNT random draws of matroids
+representable over GF(2), GF(3), GF(5), of ranks 3 to 6 on at most 10 points (draws of smaller
+rank are skipped).  Some entries belong to the classes where the tail order is proved.  For each matroid
 both polynomials (Chow and augmented Chow) are computed from the lattice of flats and every
 central tail is compared with that of the Boolean matroid of the same rank, which is computed in
 the same way.  This is evidence, not a proof; the sample is not a list up to isomorphism.

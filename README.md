@@ -7,7 +7,8 @@
 > `k = 4` proof, and the passages of the manuscript and of the documents here that describe
 > it. Release `v1.2` contains the changes made after a review of that formalization
 > (`RELEASE_CHECKS.md`). Nothing under `src/`, `tests/` and `results/` and no `k = 2` Lean
-> source has changed since `v1.0`.
+> source has changed since `v1.0`. Release `v1.3` (3 December 2026) adds the directory
+> `tail-order/` and changes nothing else; the manuscript is still the one of `v1.2`.
 
 This repository studies the probability distribution defined by the Chow polynomial of a
 loopless matroid, following R. Cheng and W. Lin, *Inequalities for Chow polynomials and Chern
@@ -33,11 +34,11 @@ Every statement about matroids rests on two results of Cheng and Lin that are **
 re-proved here: their flag expansion of the Chow polynomial (Proposition 3.26) and their
 monotonicity lemma (Lemma 3.29).
 
-## After `v1.2`: the central tail order
+## Release `v1.3`: the central tail order
 
 `tail-order/` holds a Lean library and exact checks for a further result, the central tail order
 against the Boolean matroid for uniform matroids, paving matroids, sums of lines and rank-three
-matroids with coloops. It is not part of a tagged release and is not yet in the manuscript; see
+matroids with coloops. It was added in release `v1.3` and is not yet in the manuscript; see
 `tail-order/README.md` for what is and is not machine-checked.
 
 ## The Lean theorems

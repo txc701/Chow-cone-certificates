@@ -1,20 +1,20 @@
 # Central tail order for Chow polynomials: Lean library and exact checks
 
-Status: working material added after release `v1.2`. It is not part of any tagged release, and
-the manuscript in this repository does not yet contain the corresponding sections.
+Status: added in release `v1.3` (3 December 2026). The manuscript in this repository is the one
+of release `v1.2` and does not yet contain the corresponding sections.
 
 ## The statements
 
-For a loopless matroid `M` of rank `r`, normalize the coefficients of its Chow polynomial (and of
+For a loopless matroid `M` of positive rank `r`, normalize the coefficients of its Chow polynomial (and of
 its augmented Chow polynomial) to a probability distribution. The *tail order* holds for `M` if,
 for both polynomials, every central tail probability `Pr(|X - centre| >= k/2)` is at most the
 corresponding one for the Boolean matroid of rank `r`. It implies the comparison of `E f(X)` for
 every convex `f`, hence Conjecture 3.14 of Cheng and Lin for `M` and every `k`.
 
-The tail order is proved, in every rank, for uniform matroids, paving matroids, direct sums of
+The tail order is proved, in every positive rank, for uniform matroids, paving matroids, direct sums of
 rank-two uniform matroids and coloops, and direct sums of a simple rank-three matroid and coloops
-(so for every loopless matroid of rank at most three). Whether it holds for every loopless
-matroid is open. The written proofs are in the manuscript sections in preparation.
+(so for every loopless matroid of rank one, two, or three). Whether it holds for every loopless
+matroid of positive rank is open. The written proofs are in the manuscript sections in preparation.
 
 ## What Lean checks (`lean/ChowTail`, 26 modules, 527 theorems)
 
@@ -43,9 +43,10 @@ from them), and that the polynomials defined in the library by recurrences are t
 derangement polynomials. The comparison between uniform matroids on `n + 1` and `n` points is
 formal only in an abstract form, for rank at least 3 (`uniform_tail_family`).
 
-**Review.** The agreement of the Lean statements with the text has been reviewed neither by a
-person nor by separate sessions of the AI system (Claude Code) that wrote the library. The proofs
-have not been refereed.
+**Review.** A separate AI system (Codex) rebuilt the library, scanned the axioms of all its
+theorems, compared the main formal statements with the text and tested the matroid identities
+on finite examples with separately written programs. No person has compared the Lean statements
+with the text, and the proofs have not been refereed.
 
 Build (about 10 minutes, after `lake exe cache get` in `../lean`):
 
@@ -63,6 +64,8 @@ These are tests, not proofs. Run from inside `checks/`.
   checks, no failure.
 * `semismall_check.py`: the semi-small recursions, the line lemma and the deletion increments on
   30 matroids (1,218 checks, no failure); uses `indep.py`.
-* `run2.py SEED COUNT`: the tail order on matroids outside the four classes. `run2.py 1 1500`
-  (log included) tests 1,413 matroids of ranks 3 to 6 on at most 10 points, both polynomials
-  (2,826 tests); 1,073 of them are not paving; no failure. Uses `indep.py`.
+* `run2.py SEED COUNT`: tests both polynomials on a sample that includes matroids outside the
+  four classes. With `python3 run2.py 1 1500` (log included) the sample has 1,400 random entries
+  on at most ten points and thirteen named examples, two of them on eleven points. The 1,413
+  entries have ranks 3 to 6; 1,073 are not paving, which is not the same as lying outside all
+  four classes. All 2,826 comparisons pass. The sample is not a list up to isomorphism.
